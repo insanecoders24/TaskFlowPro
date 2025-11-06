@@ -1,0 +1,227 @@
+{
+  "repository": "TaskFlowPro",
+  "source_branch": "main",
+  "target_branch": "remediated-code-1015",
+  "processed_files": 31,
+  "changed_files": 0,
+  "issues_total": 0,
+  "files": [
+    {
+      "filename": ".firebase/hosting.LmZpcmViYXNlL25vdGVzdGFraW5nLTU2ODE5L2hvc3Rpbmc.cache",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": ".firebase/notestaking-56819/hosting/assets/index-kfcu5Uq8.css",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": ".firebase/notestaking-56819/hosting/index.html",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": ".firebaserc",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": ".gitignore",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "eslint.config.js",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "firebase.json",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "index.html",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "package-lock.json",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "package.json",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "pnpm-lock.yaml",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "postcss.config.js",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/App.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/AuthForm.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/Header.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/Sidebar.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/StatsCard.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/StatsRow.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/TodoFilters.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/TodoForm.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/components/TodoItem.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/index.css",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/lib/firebase.ts",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/main.tsx",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/services/todoService.ts",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "src/vite-env.d.ts",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "tailwind.config.js",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "tsconfig.app.json",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "tsconfig.json",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "tsconfig.node.json",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    },
+    {
+      "filename": "vite.config.ts",
+      "issues": [],
+      "summary": {
+        "issue_count": 0
+      }
+    }
+  ]
+}
